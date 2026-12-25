@@ -7,7 +7,7 @@
 
 <p align="center">
   <sup>1</sup><a href="https://hkust.edu.hk/">The Hong Kong University of Science and Technology</a> &nbsp;&nbsp;
-  <sup>2</sup><a href="https://www.deeproute.ai/en">DeepRoute</a>
+  <sup>2</sup><a href="https://www.deeproute.ai/en">DeepRoute.ai</a>
 </p>
 
 <p align="center">
